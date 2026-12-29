@@ -11,3 +11,6 @@ and answers questions about who deserves recognition. A human makes the final ca
 
 Needs Discord and OpenRouter connectors. No API keys are stored in the code.
 Built for Fly.io Hack-mas 2026.
+
+## Memory
+`python3 memory.py` saves the sample messages to Pinecone (Sprites connector) and searches them by meaning.
